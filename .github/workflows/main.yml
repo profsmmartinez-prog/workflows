@@ -12,11 +12,11 @@ jobs:
         uses: actions/checkout@v4
   #dsasdsadasdsadsad
       - name: Verificar compilador
-        uses: g++ --version
+        run: g++ --version
 
       - name: Compilar
-        uses: g++ HolaMundo.cpp -o programa
+        run: g++ HolaMundo.cpp -o programa
 
       - name: Ejecutar el programa
-        uses: ./programa
+        run: ./programa
           
