@@ -1,0 +1,22 @@
+name: C++ CI
+
+on:
+  push:
+    branches: [ "main" ]
+    
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del codigo.
+        uses: actions/checkout@v4
+  #dsasdsadasdsadsad
+      - name: Verificar compilador
+        uses: g++ --version
+
+      - name: Compilar
+        uses: g++ HolaMundo.cpp -o programa
+
+      - name: Ejecutar el programa
+        uses: ./programa
+          
